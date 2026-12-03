@@ -74,15 +74,6 @@ A growing collection of Excel resources for business reporting, KPI monitoring, 
 
 ---
 
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KHALIDALSHAMMARI5&theme=github-compact&hide_border=true" width="100%" alt="Contribution Activity"/>
-
-</div>
-
----
 
 <div align="center">
 
